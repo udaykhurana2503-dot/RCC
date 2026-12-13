@@ -1,0 +1,1367 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raman Coaching Center | 28+ Years of Academic Excellence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        @keyframes spinBorder {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .moving-border-box {
+            position: relative;
+            overflow: hidden;
+            border-radius: 14px;
+            padding: 3px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(67, 56, 202, 0.12);
+        }
+
+        .moving-border-box::before {
+            content: "";
+            position: absolute;
+            width: 250%;
+            height: 250%;
+            background: conic-gradient(
+                transparent 0deg,
+                transparent 240deg,
+                #0d9488 290deg,   /* Teal glow */
+                #4f46e5 330deg,   /* Indigo glow */
+                #f59e0b 360deg    /* Gold/Amber tip */
+            );
+            animation: spinBorder 3s linear infinite;
+        }
+
+        .moving-border-inner {
+            position: relative;
+            background: #ffffff;
+            border-radius: 11px;
+            padding: 6px 14px;
+            z-index: 1;
+        }
+    </style>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- Responsive Navbar -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3.5 flex justify-between items-center">
+           <a href="#" class="flex items-center gap-3">
+                <img src="logo.jpeg" alt="Raman Coaching Center Logo" class="w-11 h-11 md:w-14 md:h-14 rounded-full object-cover shadow-sm border-2 border-teal-600 shrink-0">
+                
+                <!-- Moving Border Wrapper -->
+                <div class="moving-border-box">
+                    <div class="moving-border-inner">
+                        <span class="text-lg sm:text-2xl md:text-3xl font-extrabold text-indigo-800 tracking-tight block leading-tight">
+                            Raman Coaching Center
+                        </span>
+                        <span class="text-[10px] md:text-xs font-bold text-teal-700 tracking-wider uppercase block">
+                            Est. 1998 • 28+ Years Legacy
+                        </span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex space-x-6 font-medium text-slate-600 text-sm">
+                <a href="#about" class="hover:text-indigo-600 transition">Mentors & Legacy</a>
+                <a href="#courses" class="hover:text-indigo-600 transition">Courses</a>
+                <a href="#playlists" class="hover:text-indigo-600 transition">Playlists & Links</a>
+                <a href="#pyqs" class="hover:text-indigo-600 transition">PYQs</a>
+                  <a href="#fees-section" class="text-teal-700 font-bold hover:text-teal-800 transition">My Fees</a>
+                <a href="#feedback" class="hover:text-indigo-600 transition">Feedback</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <a href="#contact" class="hidden sm:inline-block bg-indigo-600 text-white px-4 py-2 md:px-5 md:py-2.5 rounded-lg font-semibold hover:bg-indigo-700 transition text-xs md:text-sm shadow-sm">
+                    Book Free Demo
+                </a>
+                <!-- Mobile Hamburger Button -->
+                <button onclick="toggleMobileMenu()" class="lg:hidden text-slate-700 hover:text-indigo-600 p-2 focus:outline-none text-2xl" aria-label="Toggle Menu">
+                    <i class="fas fa-bars" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-2 shadow-md">
+            <a href="#about" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium hover:text-indigo-600">Mentors & Legacy</a>
+            <a href="#courses" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium hover:text-indigo-600">Courses (Nursery–12th)</a>
+            <a href="#playlists" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium hover:text-indigo-600">Playlists & Links</a>
+            <a href="#pyqs" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium hover:text-indigo-600">PYQs</a>
+            <a href="#fees-section" onclick="toggleMobileMenu()" class="block py-2 text-teal-700 font-bold hover:text-teal-800">My Fees</a>
+            <a href="#feedback" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 font-medium hover:text-indigo-600">Feedback</a>
+            <a href="#contact" onclick="toggleMobileMenu()" class="block w-full text-center bg-indigo-600 text-white py-2.5 rounded-lg font-semibold mt-2">
+                Book Free Demo
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-r from-indigo-800 via-indigo-700 to-teal-700 text-white py-12 md:py-20 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+            <div>
+                <div class="inline-flex items-center gap-2 bg-white/15 text-amber-200 text-xs md:text-sm font-semibold px-4 py-1.5 rounded-full mb-4">
+                    <i class="fas fa-award"></i>
+                    <span>28+ Years of Academic Excellence • Admissions Open 2026–27</span>
+                </div>
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mt-2 leading-tight">
+                    Building Strong Foundations for Bright Futures
+                </h1>
+                <p class="mt-4 text-indigo-100 text-base md:text-lg">
+                    Personalized attention, concept-based learning, and regular test series from <strong>Nursery to Class 12th</strong> with dedicated primary and senior wings.
+                </p>
+                <div class="mt-8 flex flex-wrap gap-3 md:gap-4">
+                    <a href="#contact" class="bg-amber-400 text-slate-900 px-6 py-3 rounded-lg font-bold shadow hover:bg-amber-300 transition text-sm md:text-base">
+                        Enroll Now
+                    </a>
+                    <a href="#playlists" class="border border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white/10 transition text-sm md:text-base">
+                        Watch Class 10 & 12 Playlists
+                    </a>
+                </div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-white/20">
+                <h3 class="text-lg md:text-xl font-bold mb-4"><i class="fas fa-bullhorn mr-2 text-amber-300"></i>Latest Notice Board</h3>
+                <ul class="space-y-3 text-sm md:text-base text-indigo-50">
+                    <li class="flex items-start gap-2.5">
+                        <i class="fas fa-check-circle text-emerald-300 mt-1"></i>
+                        <span>New Primary Foundation Batches (Nursery – Class 5th) have been started. </span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fas fa-check-circle text-emerald-300 mt-1"></i>
+                        <span>Revision batches for (Class-10th and Class-12th) is atarting from 1st January 2027. </span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fas fa-check-circle text-emerald-300 mt-1"></i>
+                        <span>Class 6th–12th Board Excellence Batches & Weekly Mock Tests open.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fas fa-check-circle text-emerald-300 mt-1"></i>
+                        <span>Free 3-day demo classes for all new students.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i class="fas fa-check-circle text-emerald-300 mt-1"></i>
+                        <span>Free Class 10th & 12th Board PYQs & YouTube Playlists available below!</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- 28-Year Legacy & Mentors Section (Father & Mother) -->
+    <section id="about" class="py-12 md:py-16 px-4 max-w-6xl mx-auto">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 sm:p-8 md:p-12">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-teal-700 font-bold text-xs md:text-sm uppercase tracking-wider">Our Legacy • Founded 28 Years Ago</span>
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-1">Nearly Three Decades of Shaping Student Success</h2>
+                <p class="text-slate-600 mt-3 leading-relaxed text-sm md:text-base">
+                    Started <strong>28 years ago</strong> with a dedication to personal mentorship and conceptual clarity, <strong>Raman Coaching Center</strong> nurtures students right from their very first school steps in Nursery up to Class 12th Board Examinations.
+                </p>
+            </div>
+
+            <!-- Two Mentors Grid -->
+            <div class="grid md:grid-cols-2 gap-8 items-stretch">
+                <!-- Father's Card -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200 flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
+                    <div class="relative shrink-0">
+                        <img src="raman-sir.jpeg" alt="Raman Sir - Founder & Senior Mentor" class="w-40 h-48 object-cover object-top rounded-2xl shadow-md border-4 border-white">
+                        <span class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 bg-indigo-700 text-white text-[11px] font-bold px-3 py-0.5 rounded-full whitespace-nowrap shadow">
+                            Class 6th – 12th
+                        </span>
+                    </div>
+                    <div class="flex flex-col justify-between h-full">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900">Raman Sir</h3>
+                            <p class="text-xs font-bold text-indigo-600 uppercase tracking-wide mt-0.5">Founder & Senior Wing Mentor</p>
+                            <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                                With <strong>28+ years of teaching experience</strong>, Raman Sir leads Classes 6th to 12th—focusing on deep NCERT mastery, board exam writing skills, and weekly test analysis.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-slate-200 text-xs font-semibold text-slate-500">
+                            <i class="fas fa-chalkboard-teacher text-indigo-600 mr-1.5"></i>Specializes in Maths, Science & Physics
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mother's Card -->
+                <div class="bg-teal-50/50 rounded-2xl p-6 border border-teal-100 flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
+                    <div class="relative shrink-0">
+                        <!-- Replace 'mother.jpeg' with your mother's photo file name -->
+                         <!-- Replace 'mother.jpeg' with your mother's photo file name -->
+                        <img src="primary-mentor.jpeg" alt="Primary Wing Mentor - Nursery to 5th" class="w-40 h-48 object-cover object-top rounded-2xl shadow-md border-4 border-white" onerror="this.src='https://placeholder.com'">
+                        <span class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 bg-teal-600 text-white text-[11px] font-bold px-3 py-0.5 rounded-full whitespace-nowrap shadow">
+                            Nursery – Class 5th
+                        </span>
+                    </div>
+                    <div class="flex flex-col justify-between h-full">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-900">Primary Wing Mentor</h3>
+                            <p class="text-xs font-bold text-teal-700 uppercase tracking-wide mt-0.5">Head of Primary Foundation (Nursery – 5th)</p>
+                            <p class="text-slate-600 text-sm mt-3 leading-relaxed">
+                                Dedicated to nurturing young learners from <strong>Nursery to Class 5th</strong> with patient, motherly care—building strong reading, handwriting, spoken English, and basic maths skills.
+                            </p>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-teal-200/60 text-xs font-semibold text-slate-600">
+                            <i class="fas fa-child text-teal-600 mr-1.5"></i>All Primary Subjects & Daily Homework Care
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Row -->
+            <div class="grid grid-cols-3 gap-4 mt-10 pt-8 border-t border-slate-100 text-center">
+                <div>
+                    <span class="text-2xl md:text-3xl font-extrabold text-indigo-700 block">28+</span>
+                    <span class="text-xs md:text-sm text-slate-500 font-medium">Years of Legacy</span>
+                </div>
+                <div>
+                    <span class="text-2xl md:text-3xl font-extrabold text-teal-600 block">1000s</span>
+                    <span class="text-xs md:text-sm text-slate-500 font-medium">Students Mentored </span>
+                </div>
+                <div>
+                    <span class="text-2xl md:text-3xl font-extrabold text-amber-600 block">Nur–12th</span>
+                    <span class="text-xs md:text-sm text-slate-500 font-medium">Complete School Care</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+  
+
+<!-- 1. LOGIN / LOGOUT BAR -->
+<div style="text-align: right; padding: 12px 20px; background: #eef2ff; border-bottom: 1px solid #c7d2fe;">
+  <span id="user-greeting" style="margin-right: 12px; font-weight: 600; color: #1e3a8a;"></span>
+  <button type="button" id="login-btn" onclick="openAuthModal()" style="background: #4f46e5; color: white; border: none; padding: 8px 16px; border-radius: 6px; font-weight: bold; cursor: pointer;">
+    Login / Register
+  </button>
+  <button type="button" id="logout-btn" onclick="logoutUser()" style="display: none; background: #dc2626; color: white; border: none; padding: 8px 16px; border-radius: 6px; font-weight: bold; cursor: pointer;">
+    Logout
+  </button>
+</div>
+
+
+
+<!-- 2. LOGIN / REGISTER POPUP MODAL -->
+<div id="auth-modal" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); justify-content: center; align-items: center; z-index: 1000;">
+  <div style="background: white; padding: 25px; border-radius: 10px; width: 90%; max-width: 380px; position: relative;">
+    <button onclick="closeAuthModal()" style="position: absolute; top: 10px; right: 15px; border: none; background: none; font-size: 20px; cursor: pointer;">&times;</button>
+    
+    <h3 id="modal-title" style="margin-top: 0;">Student Login</h3>
+    
+    <input type="text" id="auth-name" placeholder="Full Name" style="display: none; width: 100%; padding: 10px; margin-bottom: 10px; box-sizing: border-box;">
+    <input type="email" id="auth-email" placeholder="Email Address" required style="width: 100%; padding: 10px; margin-bottom: 10px; box-sizing: border-box;">
+    <input type="password" id="auth-password" placeholder="Create/Enter Password" required style="width: 100%; padding: 10px; margin-bottom: 15px; box-sizing: border-box;">
+    
+    <button onclick="submitAuth()" id="auth-submit-btn" style="width: 100%; padding: 10px; background: #1d4ed8; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold;">
+      Login
+    </button>
+    
+    <p id="auth-status" style="color: #dc2626; font-size: 14px; margin-top: 10px;"></p>
+    
+    <p style="font-size: 14px; text-align: center; margin-top: 15px;">
+      <span id="toggle-text">New user?</span>
+      <a href="#" onclick="toggleAuthMode(event)" id="toggle-link" style="color: #1d4ed8; font-weight: bold;">Register here</a>
+    </p>
+  </div>
+</div>
+<!-- STUDENT MONTHLY FEE STATUS SECTION -->
+<section id="fees-section" class="max-w-xl mx-auto mt-8 px-4">
+  <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-teal-200">
+    <div class="flex items-center justify-between mb-3">
+      <div class="flex items-center gap-2.5">
+        <span class="text-2xl">📅</span>
+        <h2 class="text-xl md:text-2xl font-bold text-slate-900">Monthly Fee Status</h2>
+      </div>
+      <button type="button" onclick="loadStudentFees()" id="refresh-fees-btn" class="hidden text-xs font-bold bg-teal-50 text-teal-700 hover:bg-teal-100 px-3 py-1.5 rounded-lg transition">
+        Refresh ↻
+      </button>
+    </div>
+
+    <!-- Shown when student is NOT logged in -->
+    <div id="fees-logged-out" class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-center">
+      <p class="text-sm text-slate-600 mb-3">Log in with your registered student account to check which <strong>monthly fees are submitted</strong>.</p>
+      <button type="button" onclick="openAuthModal()" class="bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold px-4 py-2 rounded-lg transition">
+        Login to View Monthly Fees
+      </button>
+    </div>
+
+    <!-- Loading / Status message -->
+    <p id="fees-status" class="text-sm text-indigo-600 font-medium hidden"></p>
+
+    <!-- Shown when student IS logged in -->
+    <div id="fees-card" class="hidden space-y-4">
+      <div class="flex flex-wrap justify-between items-center gap-2 bg-slate-50 px-4 py-2.5 rounded-xl border border-slate-200 text-xs md:text-sm">
+        <span><strong>Class:</strong> <span id="fee-batch" class="text-indigo-700 font-semibold">-</span></span>
+        <span><strong>Monthly Fee:</strong> ₹<span id="fee-monthly">0</span></span>
+        <span><strong>Total Submitted:</strong> <span class="text-emerald-700 font-bold">₹<span id="fee-paid">0</span></span></span>
+      </div>
+
+      <!-- Month-by-Month Badges -->
+      <div id="monthly-fees-grid" class="grid grid-cols-3 sm:grid-cols-4 gap-2.5"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. FEEDBACK SECTION -->
+<!-- 3. SUGGESTION BOX SECTION -->
+<section id="feedback" class="max-w-xl mx-auto my-10 px-4">
+  <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-indigo-100">
+    <div class="flex items-center gap-2.5 mb-2">
+      <span class="text-2xl">💡</span>
+      <h2 class="text-xl md:text-2xl font-bold text-slate-900">Student & Parent Suggestion Box</h2>
+    </div>
+    
+    <p class="text-slate-600 text-sm mb-3">
+      Your ideas help us improve! Request specific <strong>PYQ papers</strong>, <strong>YouTube video topics</strong>, or share feedback on batches.
+    </p>
+
+    <p id="fb-login-note" class="text-xs font-semibold text-indigo-600 bg-indigo-50 px-3 py-2 rounded-lg mb-4">
+      Please login first so we know who sent the suggestion.
+    </p>
+    
+    <textarea id="feedback-msg" rows="4" 
+      placeholder="Example: Please upload Class 12th Maths 2025 Set 2 paper, or make a One-Shot video on Trigonometry..." 
+      class="w-full p-3.5 text-sm text-slate-800 border border-slate-300 rounded-xl focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 mb-4"></textarea>
+    
+    <button onclick="submitFeedback()" id="fb-submit-btn" 
+      class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-2.5 rounded-xl text-sm shadow-sm transition cursor-pointer">
+      Send Suggestion →
+    </button>
+    
+    <p id="fb-status" class="text-sm font-medium mt-3"></p>
+  </div>
+</section>
+
+  
+  <p id="fb-status" style="font-size: 14px; margin-top: 10px;"></p>
+</div>
+    <!-- Courses Section (Includes Nursery to 5th + Working Playlist Links) -->
+    <section id="courses" class="py-12 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900">Our Academic Batches</h2>
+            <p class="text-slate-600 mt-2 text-sm md:text-base">Structured courses designed for complete syllabus mastery from Nursery to 12th</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1: Nursery to 5th (Mother's Wing) -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border-2 border-teal-500 relative hover:shadow-md transition flex flex-col justify-between">
+                <span class="absolute -top-3 right-4 bg-teal-600 text-white text-xs font-bold px-3 py-1 rounded-full">Primary Wing</span>
+                <div>
+                    <div class="w-12 h-12 bg-teal-100 text-teal-700 rounded-lg flex items-center justify-center text-xl mb-4">
+                        <span class="text-2xl">🎨</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Primary Foundation (Nursery – 5th)</h3>
+                    <p class="text-slate-600 text-sm mb-4">Taught personally by Ma'am with focus on reading, writing, spoken English, basic maths, and neat handwriting.</p>
+                </div>
+                <div>
+                    <span class="text-xs font-semibold bg-teal-50 text-teal-700 px-3 py-1 rounded-full inline-block mb-4">All Subjects Covered</span>
+                    <button onclick="inquirePrimary()" class="block w-full text-center bg-teal-50 hover:bg-teal-600 text-teal-800 hover:text-white font-semibold py-2 rounded-lg text-sm transition">
+                        Inquire with Supriya Ma'am →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 2: Class 6-8 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center text-xl mb-4">
+                     <span class="text-2xl">📚</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Junior Foundation (Class 6–8)</h3>
+                    <p class="text-slate-600 text-sm mb-4">Focus on core concepts in Mathematics, Science, and English to build strong analytical habits early.</p>
+                </div>
+                <div>
+                    <span class="text-xs font-semibold bg-blue-50 text-blue-700 px-3 py-1 rounded-full inline-block mb-4">Evening: 6:30 PM – 8:00 PM</span>
+                    <a href="#contact" class="block text-center bg-blue-50 hover:bg-blue-600 text-blue-700 hover:text-white font-semibold py-2 rounded-lg text-sm transition">
+                        Book Free Demo →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 3: Class 9 & 10 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border-2 border-indigo-600 relative hover:shadow-md transition flex flex-col justify-between">
+                <span class="absolute -top-3 right-4 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full">Most Popular</span>
+                <div>
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center text-xl mb-4">
+                        <span class="text-2xl">🏆</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Board Excellence (Class 9 & 10)</h3>
+                    <p class="text-slate-600 text-sm mb-4">Complete NCERT & reference book coverage, previous year papers, and weekly chapter-wise tests.</p>
+                </div>
+                <div>
+                    <span class="text-xs font-semibold bg-indigo-50 text-indigo-700 px-3 py-1 rounded-full inline-block mb-4">Subjects: Maths & Science</span>
+                    <button onclick="jumpToPlaylist('10')" class="block w-full text-center bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 rounded-lg text-sm transition">
+                        Watch Class 10th Playlist →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 4: Class 11 & 12 -->
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 hover:shadow-md transition flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center text-xl mb-4">
+                     <span class="text-2xl">⚛️</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Senior Secondary (Class 11 & 12)</h3>
+                    <p class="text-slate-600 text-sm mb-4">In-depth subject coaching with board exam writing practice and concept-clearing doubt sessions.</p>
+                </div>
+                <div>
+                    <span class="text-xs font-semibold bg-emerald-50 text-emerald-700 px-3 py-1 rounded-full inline-block mb-4">Subjects: Maths & Physics</span>
+                    <button onclick="jumpToPlaylist('12')" class="block w-full text-center bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2 rounded-lg text-sm transition">
+                        Watch Class 12th Playlist →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Official Channels & Class 10th/12th Playlists -->
+    <section id="playlists" class="bg-slate-900 text-white py-16 px-4 my-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-amber-400 font-semibold text-xs md:text-sm uppercase tracking-wider">Free Online Learning</span>
+                <h2 class="text-2xl md:text-3xl font-bold mt-1">Official Channels & Class 10th / 12th Playlists</h2>
+                <p class="text-slate-400 mt-2 max-w-2xl mx-auto text-sm md:text-base">
+                    Connect with Raman Coaching Center on YouTube, Telegram, and Facebook, and explore our curated board exam video playlists.
+                </p>
+            </div>
+
+    <div class="grid md:grid-cols-3 gap-6 mb-14">
+                <!-- YouTube Card -->
+                <div class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 text-red-500 bg-red-600/20 rounded-xl flex items-center justify-center text-2xl mb-4">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">YouTube Channel</h3>
+                        <p class="text-slate-400 text-sm mt-2">Watch full chapter explanations, Class 10th & 12th One-Shot revision videos, and board exam tips by Raman Sir.</p>
+                    </div>
+                    <a href="https://youtube.com/@ramankhurana-rv4ml?si=HlbdxQUVViXHR4gD" target="_blank" class="mt-6 inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white font-semibold py-2.5 px-4 rounded-lg transition">
+                        <span>Subscribe on YouTube</span>
+                        <i class="fas fa-external-link-alt text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Telegram Card -->
+                <div class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 text-sky-400 bg-sky-500/20 rounded-xl flex items-center justify-center text-2xl mb-4">
+                           <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Telegram Channel</h3>
+                        <p class="text-slate-400 text-sm mt-2">Download free handwritten notes, formula sheets, PYQ solutions, and weekly test schedules directly on your phone.</p>
+                    </div>
+                    <a href="https://t.me/Ramancoachingcenter" target="_blank" class="mt-6 inline-flex items-center justify-center gap-2 bg-sky-500 hover:bg-sky-600 text-white font-semibold py-2.5 px-4 rounded-lg transition">
+                        <span>Join Telegram Channel</span>
+                        <i class="fas fa-external-link-alt text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Facebook Card -->
+                <div class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 text-blue-400 bg-blue-600/20 rounded-xl flex items-center justify-center text-2xl mb-4">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.407.593 24 1.325 24H12.82v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116c.73 0 1.323-.593 1.323-1.325V1.325C24 .593 23.407 0 22.675 0z"/></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Facebook Page</h3>
+                        <p class="text-slate-400 text-sm mt-2">Stay updated with student board achievements, batch announcements, parent-teacher notices, and community posts.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/1FiJt1pwS5/" target="_blank" class="mt-6 inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 px-4 rounded-lg transition">
+                        <span>Follow on Facebook</span>
+                        <i class="fas fa-external-link-alt text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-12">
+                <div class="flex flex-wrap justify-between items-center gap-4 mb-8">
+                    <div>
+                        <h3 class="text-xl md:text-2xl font-bold">Featured Board Exam Playlists</h3>
+                        <p class="text-slate-400 text-xs md:text-sm">Chapter-wise One-Shot lectures & NCERT solutions by Raman Sir</p>
+                    </div>
+                    <div class="flex gap-2">
+                        <button onclick="filterPlaylist('all')" id="pl-all" class="pl-tab bg-amber-400 text-slate-900 px-4 py-1.5 rounded-lg text-xs md:text-sm font-bold transition">All</button>
+                        <button onclick="filterPlaylist('10')" id="pl-10" class="pl-tab bg-slate-800 text-slate-300 hover:bg-slate-700 px-4 py-1.5 rounded-lg text-xs md:text-sm font-semibold transition">Class 10th</button>
+                        <button onclick="filterPlaylist('12')" id="pl-12" class="pl-tab bg-slate-800 text-slate-300 hover:bg-slate-700 px-4 py-1.5 rounded-lg text-xs md:text-sm font-semibold transition">Class 12th</button>
+                    </div>
+                </div>
+                <div id="playlistGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Previous Year Question Papers (PYQs) -->
+    <section id="pyqs" class="py-12 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-10">
+            <span class="text-indigo-600 font-bold text-xs md:text-sm uppercase tracking-wider">Free Study Material</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-1">Previous Year Question Papers (PYQs)</h2>
+            <p class="text-slate-600 mt-2 text-sm md:text-base">Download curated board papers for Class 10th and Class 12th</p>
+            <div class="flex justify-center gap-3 mt-6">
+                <button onclick="filterPyq('all')" id="tab-all" class="pyq-tab bg-indigo-600 text-white px-5 py-2 rounded-lg text-xs md:text-sm font-semibold transition">All Papers</button>
+                <button onclick="filterPyq('10')" id="tab-10" class="pyq-tab bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 px-5 py-2 rounded-lg text-xs md:text-sm font-semibold transition">Class 10th</button>
+                <button onclick="filterPyq('12')" id="tab-12" class="pyq-tab bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 px-5 py-2 rounded-lg text-xs md:text-sm font-semibold transition">Class 12th</button>
+            </div>
+        </div>
+        <div id="pyqGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </section>
+    <!-- PYQ Year Selection Popup Modal -->
+<div id="pyqModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4" style="background-color: rgba(15, 23, 42, 0.92);">
+  
+  <!-- Solid White Pop-Up Box (Scrollable Up & Down) -->
+  <div class="bg-white rounded-2xl shadow-2xl border border-slate-200" style="width: 100%; max-width: 500px; max-height: 85vh; overflow-y: auto; padding: 24px; background-color: #ffffff;">
+    
+    <!-- Header -->
+    <div class="flex justify-between items-start mb-4">
+      <div>
+        <span id="modalBadge" class="text-xs font-bold bg-indigo-50 text-indigo-600 px-2.5 py-1 rounded">Class 10th</span>
+        <h3 id="modalTitle" class="text-xl font-bold text-slate-900 mt-2">Class 10th Maths PYQs</h3>
+        <p class="text-sm text-slate-500 mt-0.5">Select an academic year below to view or print the PDF.</p>
+      </div>
+      <button onclick="closePyqModal()" class="text-slate-400 hover:text-slate-700 text-2xl leading-none font-bold">&times;</button>
+    </div>
+
+    <!-- Year Buttons List (Inside the white box so it scrolls smoothly) -->
+    <div id="modalYearsList" class="space-y-2.5 my-5"></div>
+
+    <!-- Close Button -->
+    <button onclick="closePyqModal()" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2.5 rounded-xl transition">
+      Close Window
+    </button>
+
+  </div>
+</div>
+  
+  <!-- Solid White Pop-Up Box (Scrollable Up & Down) -->
+  <div class="bg-white rounded-2xl shadow-2xl border border-slate-200" style="width: 100%; max-width: 500px; max-height: 85vh; overflow-y: auto; padding: 24px; background-color: #ffffff;">
+    
+    <!-- Header -->
+    <div class="flex justify-between items-start mb-4">
+      <div>
+        <span id="modalBadge" class="text-xs font-bold bg-indigo-50 text-indigo-600 px-2.5 py-1 rounded">Class 10th</span>
+        <h3 id="modalTitle" class="text-xl font-bold text-slate-900 mt-2">Class 10th Maths PYQs</h3>
+        <p class="text-sm text-slate-500 mt-0.5">Select an academic year below to view or print the PDF.</p>
+      </div>
+      <button onclick="closePyqModal()" class="text-slate-400 hover:text-slate-700 text-2xl leading-none font-bold">&times;</button>
+    </div>
+
+    <!-- Year Buttons List (Inside the white box so it scrolls smoothly) -->
+    <div id="modalYearsList" class="space-y-2.5 my-5"></div>
+
+    <!-- Close Button -->
+    <button onclick="closePyqModal()" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold py-2.5 rounded-xl transition">
+      Close Window
+    </button>
+
+  </div>
+</div>
+
+    <!-- Student & Parent Feedback -->
+    <section id="feedback" class="bg-white py-16 px-4 border-y border-slate-200 my-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-teal-700 font-bold text-xs md:text-sm uppercase tracking-wider">Reviews & Testimonials</span>
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mt-1">What Our Students & Parents Say</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <div id="reviewsList" class="lg:col-span-7 space-y-4">
+                    <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                        <div class="flex justify-between items-center mb-2">
+                            <div>
+                                <h4 class="font-bold text-slate-900">Aarav Sharma</h4>
+                                <span class="text-xs text-indigo-600 font-semibold">Class 10th Student • Scored 96% in Maths</span>
+                            </div>
+                            <div class="text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 text-sm">"Raman Sir explains every concept from the basics. The weekly Sunday tests and PYQ practice removed all my board exam fear!"</p>
+                    </div>
+
+                    <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                        <div class="flex justify-between items-center mb-2">
+                            <div>
+                                <h4 class="font-bold text-slate-900">Mrs. Sunita Verma</h4>
+                                <span class="text-xs text-teal-700 font-semibold">Parent (Class 12th Physics & Maths)</span>
+                            </div>
+                            <div class="text-amber-400 text-sm">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 text-sm">"Personal attention and regular updates after every test make Raman Coaching Center stand apart. Truly a trusted institution for decades."</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-indigo-50/60 p-6 rounded-2xl border border-indigo-100">
+                    <h3 class="text-xl font-bold text-slate-900 mb-1">Share Your Feedback</h3>
+                    <p class="text-xs text-slate-600 mb-4">Studied at Raman Coaching Center? Leave a review!</p>
+                    <form id="feedbackForm" class="space-y-3">
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Your Name</label>
+                            <input type="text" id="fbName" required placeholder="e.g., Rohan Kumar" class="w-full px-3 py-2 bg-white border rounded-lg text-sm outline-none focus:ring-2 focus:ring-indigo-500">
+                        </div>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-semibold mb-1">Role / Class</label>
+                                <input type="text" id="fbRole" required placeholder="e.g., Class 12th" class="w-full px-3 py-2 bg-white border rounded-lg text-sm outline-none focus:ring-2 focus:ring-indigo-500">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold mb-1">Rating</label>
+                                <select id="fbRating" class="w-full px-3 py-2 bg-white border rounded-lg text-sm outline-none focus:ring-2 focus:ring-indigo-500">
+                                    <option value="5">★★★★★ (5/5)</option>
+                                    <option value="4">★★★★☆ (4/5)</option>
+                                    <option value="3">★★★☆☆ (3/5)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold mb-1">Your Experience</label>
+                            <textarea id="fbMessage" rows="3" required placeholder="Write your feedback here..." class="w-full px-3 py-2 bg-white border rounded-lg text-sm outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2.5 rounded-lg text-sm transition">
+                            Post Feedback
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dual WhatsApp Admission Inquiry Form -->
+    <section id="contact" class="py-12 px-4 max-w-4xl mx-auto">
+        <div class="bg-white rounded-2xl shadow-md p-6 sm:p-8 border border-slate-100">
+            <h2 class="text-2xl font-bold text-center mb-2">Secure your excellent future now!!</h2>
+            <p class="text-center text-slate-600 text-sm mb-8">
+                Select your class below—<strong>Nursery to Class 5th</strong> inquiries go directly to Ma'am, and <strong>Class 6th to 12th</strong> inquiries go directly to Raman Sir!
+            </p>
+
+            <form id="inquiryForm" class="space-y-4">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium mb-1">Student Name</label>
+                        <input type="text" id="studentName" required placeholder="Enter full name" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-1">Class</label>
+                        <select id="studentClass" onchange="suggestBatch()" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none">
+                            <option value="Nursery - Class 5th">Nursery – Class 5th (Primary Wing)</option>
+                            <option value="Class 6-8">Class 6th – 8th</option>
+                            <option value="Class 9">Class 9th</option>
+                            <option value="Class 10" selected>Class 10th (Board)</option>
+                            <option value="Class 11">Class 11th</option>
+                            <option value="Class 12">Class 12th (Board)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Smart Batch & Mentor Indicator -->
+                <div id="smartTip" class="bg-indigo-50 text-indigo-800 text-sm p-3 rounded-lg flex items-center gap-2">
+                    <i class="fas fa-robot shrink-0"></i>
+                    <span><strong>Mentor: Raman Sir</strong> • Board Excellence Batch (4:00 PM – 5:15 PM) + Weekly Sunday Test Series.</span>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium mb-1">Subject(s) Needed</label>
+                        <input type="text" id="subjects" required placeholder="e.g., Maths, Science, or All Subjects" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-1">Parent's Phone Number</label>
+                        <input type="tel" id="phone" required placeholder="Enter 10-digit mobile number" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-indigo-500 outline-none">
+                    </div>
+                </div>
+              
+
+                <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-lg transition flex items-center justify-center gap-2 shadow">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                    <span id="submitBtnText">Send Inquiry to Raman Sir via WhatsApp</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-300 py-10 px-4 text-center">
+        <div class="flex items-center justify-center gap-3 mb-2">
+            <img src="logo.jpeg" alt="Logo" class="w-9 h-9 rounded-full border border-teal-500">
+            <h3 class="text-xl font-bold text-white">Raman Coaching Center</h3>
+        </div>
+        <p class="text-sm text-slate-400 mt-1">28+ Years Legacy • Nursery to Class 12th • Empowering students with quality education and personal mentorship.</p>
+        <p class="text-xs text-slate-500 mt-6">© 2026 Raman Coaching Center. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating RCC(s) AI Assistant Chatbot -->
+    <div class="fixed bottom-5 right-5 z-50">
+        <div id="chatBox" class="hidden bg-white w-72 sm:w-80 rounded-2xl shadow-xl border border-slate-200 mb-3 overflow-hidden">
+            <div class="bg-indigo-600 text-white px-4 py-3 flex justify-between items-center font-semibold">
+                <span><i class="fas fa-robot mr-2"></i>RCC(s) AI Assistant</span>
+                <button onclick="toggleChat()" class="text-white hover:text-indigo-200 text-xl leading-none">&times;</button>
+            </div>
+            <div id="chatMessages" class="p-3 h-60 overflow-y-auto space-y-2 text-sm bg-slate-50">
+                <div class="bg-indigo-100 text-indigo-900 p-2.5 rounded-lg">
+                    Hi! Ask me about Nursery–5th Primary Wing, Class 6–12 batches, playlists, PYQs, or free demo classes!
+                </div>
+            </div>
+            <div class="p-2 border-t flex gap-2 bg-white">
+                <input type="text" id="chatInput" onkeypress="if(event.key==='Enter') sendMessage()" placeholder="Ask a question..." class="flex-1 text-sm px-3 py-1.5 border rounded-lg outline-none">
+                <button onclick="sendMessage()" class="bg-indigo-600 text-white px-3 py-1.5 rounded-lg text-sm hover:bg-indigo-700">Send</button>
+            </div>
+        </div>
+            <button onclick="toggleChat()" class="bg-indigo-600 hover:bg-indigo-700 text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center text-3xl ml-auto transition" aria-label="Open AI Assistant">
+            🤖
+        </button>
+        </button>
+    </div>
+
+    <script>
+      
+        // ============================================================
+        // 1. EDIT YOUR PARENTS' WHATSAPP NUMBERS & CHANNEL LINKS HERE
+        // ============================================================
+
+        // Father's WhatsApp Number (For Class 6th to 12th inquiries)
+        // Format: "91" followed by 10-digit mobile number (no + or spaces)
+        const FATHER_WHATSAPP_NUMBER = "919897911734";
+
+        // Mother's WhatsApp Number (For Nursery to Class 5th inquiries)
+        // Format: "91" followed by 10-digit mobile number (no + or spaces)
+        const MOTHER_WHATSAPP_NUMBER = "919758312046";
+
+        // Paste your real YouTube, Telegram, and Facebook links below
+        const socialLinks = [
+            {
+                name: "YouTube Channel",
+                icon: "fab fa-youtube",
+                colorClass: "text-red-500 bg-red-600/20",
+                btnClass: "bg-red-600 hover:bg-red-700",
+                btnText: "Subscribe on YouTube",
+                description: "Watch full chapter explanations, Class 10th & 12th One-Shot revision videos, and board exam tips by Raman Sir.",
+                url: "https://youtube.com/@ramankhurana-rv4ml?si=HlbdxQUVViXHR4gD" // <-- PASTE YOUTUBE CHANNEL URL HERE
+            },
+            {
+                name: "Telegram Channel",
+                icon: "fab fa-telegram-plane",
+                colorClass: "text-sky-400 bg-sky-500/20",
+                btnClass: "bg-sky-500 hover:bg-sky-600",
+                btnText: "Join Telegram Channel",
+                description: "Download free handwritten notes, formula sheets, PYQ solutions, and weekly test schedules directly on your phone.",
+                url: "https://telegram.org" // <-- PASTE TELEGRAM LINK HERE
+            },
+            {
+                name: "Facebook Page",
+                icon: "fab fa-facebook-f",
+                colorClass: "text-blue-400 bg-blue-600/20",
+                btnClass: "bg-blue-600 hover:bg-blue-700",
+                btnText: "Follow on Facebook",
+                description: "Stay updated with student board achievements, batch announcements, parent-teacher notices, and community posts.",
+                url: "https://facebook.com" // <-- PASTE FACEBOOK PAGE LINK HERE
+            }
+        ];
+
+        // Paste your exact Class 10th and Class 12th playlist URLs below
+        const playlists = [
+            { studentClass: "10", subject: "Class 10th Maths One-Shot", videosCount: "Full Syllabus", desc: "Complete NCERT, Trigonometry, Algebra & Board PYQ solutions.", playlistUrl: "https://youtube.com/playlist?list=PLB0jRMelzev8&si=V6L1NQg9uFrHfVnb" },
+            { studentClass: "12", subject: "Class 12th Maths Playlist", videosCount: "Board Series", desc: "Calculus, Vectors, 3D Geometry & Probability step-by-step lectures.", playlistUrl: "https://youtube.com" }
+        ];
+
+        // Paste your PDF file paths (e.g., "pdfs/class10-maths-2025.pdf") below
+        const pyqPapers = [
+           {
+    id: "10-maths-standard",
+    studentClass: "10",
+    title: "Class 10th Maths Standard PYQ",
+    desc: "Board Question Papers (2024–2026)",
+    years: [
+      { session: "2025–2026 (Set 1)", fileUrl: "Pdfsfolder/maths-standard/2026-set1.pdf" },
+      { session: "2025–2026 (Set 2)", fileUrl: "Pdfsfolder/maths-standard/2026-set2.pdf" },
+      { session: "2025–2026 (Set 3)", fileUrl: "Pdfsfolder/maths-standard/2026-set3.pdf" },
+
+      { session: "2024–2025 (Set 1)", fileUrl: "Pdfsfolder/maths-standard/2025-set1.pdf" },
+      { session: "2024–2025 (Set 2)", fileUrl: "Pdfsfolder/maths-standard/2025-set2.pdf" },
+      { session: "2024–2025 (Set 3)", fileUrl: "Pdfsfolder/maths-standard/2025-set3.pdf" },
+
+      { session: "2023–2024 (Set 1)", fileUrl: "Pdfsfolder/maths-standard/2024-set1.pdf" },
+      { session: "2023–2024 (Set 2)", fileUrl: "Pdfsfolder/maths-standard/2024-set2.pdf" },
+      { session: "2023–2024 (Set 3)", fileUrl: "Pdfsfolder/maths-standard/2024-set3.pdf" }
+    ]
+  },
+  {
+    id: "10-maths-basic",
+    studentClass: "10",
+    title: "Class 10th Maths Basic PYQ",
+    desc: "Board Question Papers (2024–2026) ",
+    years: [
+      { session: "2025–2026 (Set 1)", fileUrl: "Pdfsfolder/maths-basic/2026-set1.pdf" },
+      { session: "2025–2026 (Set 2)", fileUrl: "Pdfsfolder/maths-basic/2026-set2.pdf" },
+      { session: "2025–2026 (Set 3)", fileUrl: "Pdfsfolder/maths-basic/2026-set3.pdf" },
+
+      { session: "2024–2025 (Set 1)", fileUrl: "Pdfsfolder/maths-basic/2025-set1.pdf" },
+      { session: "2024–2025 (Set 2)", fileUrl: "Pdfsfolder/maths-basic/2025-set2.pdf" },
+      { session: "2024–2025 (Set 3)", fileUrl: "Pdfsfolder/maths-basic/2025-set3.pdf" },
+
+      { session: "2023–2024 (Set 1)", fileUrl: "Pdfsfolder/maths-basic/2024-set1.pdf" },
+      { session: "2023–2024 (Set 2)", fileUrl: "Pdfsfolder/maths-basic/2024-set2.pdf" },
+      { session: "2023–2024 (Set 3)", fileUrl: "Pdfsfolder/maths-basic/2024-set3.pdf" }
+    ]
+  },
+            {
+                id: "10-science",
+                studentClass: "10",
+                title: "Class 10th Science PYQ",
+                desc: "Board Question Papers (2024–2026)",
+                years: [
+                    { session: "2025–2026 (Set 1)", fileUrl: "Pdfsfolder/Science/2026-set1.pdf" },
+      { session: "2025–2026 (Set 2)", fileUrl: "Pdfsfolder/Science/2026-set2.pdf" },
+      { session: "2025–2026 (Set 3)", fileUrl: "Pdfsfolder/Science/2026-set3.pdf" },
+
+      { session: "2024–2025 (Set 1)", fileUrl: "Pdfsfolder/Science/2025-set1.pdf" },
+      { session: "2024–2025 (Set 2)", fileUrl: "Pdfsfolder/Science/2025-set2.pdf" },
+      { session: "2024–2025 (Set 3)", fileUrl: "Pdfsfolder/Science/2025-set3.pdf" },
+
+      { session: "2023–2024 (Set 1)", fileUrl: "Pdfsfolder/Science/2024-set1.pdf" },
+      { session: "2023–2024 (Set 2)", fileUrl: "Pdfsfolder/Science/2024-set2.pdf" },
+      { session: "2023–2024 (Set 3)", fileUrl: "Pdfsfolder/Science/2024-set3.pdf" }
+                   
+                ]
+            },
+            
+            {
+                id: "12-maths",
+                studentClass: "12",
+                title: "Class 12th Maths PYQ",
+                desc: "Board Question Papers (2024–2026)",
+                                years: []
+            }
+        ];
+
+        // ==========================================
+        // 2. MOBILE MENU & NAVIGATION HELPERS
+        // ==========================================
+        function toggleMobileMenu() {
+            const menu = document.getElementById("mobileMenu");
+            const icon = document.getElementById("menuIcon");
+            menu.classList.toggle("hidden");
+            icon.classList.toggle("fa-bars");
+            icon.classList.toggle("fa-times");
+        }
+
+        function jumpToPlaylist(classFilter) {
+            filterPlaylist(classFilter);
+            document.getElementById("playlists").scrollIntoView({ behavior: "smooth" });
+        }
+
+        function inquirePrimary() {
+            const select = document.getElementById("studentClass");
+            select.value = "Nursery - Class 5th";
+            suggestBatch();
+            document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+        }
+
+        // ==========================================
+        // 3. RENDER CHANNELS, PLAYLISTS & PYQS
+        // ==========================================
+        const channelGrid = document.getElementById("socialChannelsGrid");
+        if (channelGrid) {
+            channelGrid.innerHTML = socialLinks.map(ch => `
+                <div class="bg-slate-800/80 border border-slate-700 p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 ${ch.colorClass} rounded-xl flex items-center justify-center text-2xl mb-4">
+                            <i class="${ch.icon}"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">${ch.name}</h3>
+                        <p class="text-slate-400 text-sm mt-2">${ch.description}</p>
+                    </div>
+                    <a href="${ch.url}" target="_blank" class="mt-6 inline-flex items-center justify-center gap-2 ${ch.btnClass} text-white font-semibold py-2.5 px-4 rounded-lg transition">
+                        <span>${ch.btnText}</span>
+                        <i class="fas fa-external-link-alt text-xs"></i>
+                    </a>
+                </div>
+            `).join("");
+        }
+
+        function filterPlaylist(cls) {
+            document.querySelectorAll(".pl-tab").forEach(btn => {
+                btn.classList.remove("bg-amber-400", "text-slate-900", "font-bold");
+                btn.classList.add("bg-slate-800", "text-slate-300", "font-semibold");
+            });
+            const activeBtn = document.getElementById(`pl-${cls}`);
+            if (activeBtn) {
+                activeBtn.classList.remove("bg-slate-800", "text-slate-300", "font-semibold");
+                activeBtn.classList.add("bg-amber-400", "text-slate-900", "font-bold");
+            }
+
+            const filtered = cls === "all" ? playlists : playlists.filter(p => p.studentClass === cls);
+            document.getElementById("playlistGrid").innerHTML = filtered.map(pl => `
+                <div class="bg-slate-800 border border-slate-700 p-5 rounded-xl flex flex-col justify-between hover:border-amber-400/50 transition">
+                    <div>
+                        <div class="flex justify-between items-center mb-3">
+                            <span class="bg-indigo-600/30 text-indigo-300 text-xs font-bold px-2.5 py-1 rounded">Class ${pl.studentClass}th</span>
+                            <span class="text-xs text-amber-400 font-semibold">${pl.videosCount}</span>
+                        </div>
+                        <p class="text-slate-400 text-xs leading-relaxed mb-4">${pl.desc}</p>
+                    </div>
+                    <a href="${pl.playlistUrl}" target="_blank" class="w-full inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white text-xs font-bold py-2.5 rounded-lg transition">
+                        <i class="fas fa-play"></i>
+                        <span>Watch Playlist</span>
+                    </a>
+                </div>
+            `).join("");
+        }
+        filterPlaylist("all");
+function filterPyq(cls) {
+            document.querySelectorAll(".pyq-tab").forEach(btn => {
+                btn.classList.remove("bg-indigo-600", "text-white");
+                btn.classList.add("bg-white", "text-slate-700", "border", "border-slate-300");
+            });
+            const activeTab = document.getElementById(`tab-${cls}`);
+            if (activeTab) {
+                activeTab.classList.remove("bg-white", "text-slate-700", "border", "border-slate-300");
+                activeTab.classList.add("bg-indigo-600", "text-white");
+            }
+
+            const filtered = cls === "all" ? pyqPapers : pyqPapers.filter(p => p.studentClass === cls);
+            document.getElementById("pyqGrid").innerHTML = filtered.map(paper => `
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded">Class ${paper.studentClass}th</span>
+                        <h4 class="font-bold text-slate-900 text-lg mt-3">${paper.title}</h4>
+                        <p class="text-xs text-slate-500 mt-1 mb-4">${paper.desc}</p>
+                    </div>
+                    <button onclick="openPyqModal('${paper.id}')" class="w-full inline-flex items-center justify-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold py-2.5 rounded-lg transition">
+                        <span>Select Year (3 Papers) →</span>
+                    </button>
+                </div>
+            `).join("");
+        }
+        filterPyq("all");
+
+        function openPyqModal(paperId) {
+            const paper = pyqPapers.find(p => p.id === paperId);
+            if (!paper) return;
+
+            document.getElementById("modalBadge").textContent = `Class ${paper.studentClass}th`;
+            document.getElementById("modalTitle").textContent = paper.title;
+
+            document.getElementById("modalYearsList").innerHTML = paper.years.map(yr => `
+                <a href="${yr.fileUrl}" target="_blank" download class="flex items-center justify-between p-3.5 rounded-xl border border-slate-200 hover:border-indigo-500 hover:bg-indigo-50/60 transition group">
+                    <div class="flex items-center gap-3">
+                        <span class="text-lg">📄</span>
+                        <div>
+                            <span class="font-bold text-slate-900 text-sm block group-hover:text-indigo-700">Session ${yr.session}</span>
+                            <span class="text-[11px] text-slate-500">PDF Format • Ready to Print</span>
+                        </div>
+                    </div>
+                    <span class="bg-indigo-600 text-white text-xs font-bold px-3 py-1.5 rounded-lg group-hover:bg-indigo-700">
+                        Download ↓
+                    </span>
+                </a>
+            `).join("");
+
+            document.getElementById("pyqModal").classList.remove("hidden");
+        }
+
+        function closePyqModal() {
+            document.getElementById("pyqModal").classList.add("hidden");
+        }
+       // ==========================================
+        // 4. PUBLIC FEEDBACK / REVIEWS FORM HANDLER
+        // ==========================================
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbwghCXV858lVgB0cDu0aVJU69mwlGEV7mcaSE9mHiyqTLoR-dyV4KpG2qLJmomh7byK/exec';
+
+        const feedbackFormEl = document.getElementById("feedbackForm");
+        if (feedbackFormEl) {
+            feedbackFormEl.addEventListener("submit", function(e) {
+                e.preventDefault();
+                const name = document.getElementById("fbName").value;
+                const role = document.getElementById("fbRole").value;
+                const rating = parseInt(document.getElementById("fbRating").value);
+                const msg = document.getElementById("fbMessage").value;
+                const stars = '<i class="fas fa-star"></i>'.repeat(rating);
+
+                // 1. Send public review to Google Sheet ('Feedback' tab)
+                const params = new URLSearchParams();
+                params.append("action", "feedback");
+                params.append("name", name);
+                params.append("role", role);
+                params.append("rating", rating);
+                params.append("message", msg);
+
+                fetch(scriptURL, { method: 'POST', body: params })
+                    .catch(error => console.error('Sheet Error:', error));
+
+                // 2. Show review immediately on the website
+                const newReview = `
+                    <div class="bg-slate-50 p-6 rounded-xl border border-slate-200">
+                        <div class="flex justify-between items-center mb-2">
+                            <div>
+                                <h4 class="font-bold text-slate-900">${name}</h4>
+                                <span class="text-xs text-indigo-600 font-semibold">${role} • Just Now</span>
+                            </div>
+                            <div class="text-amber-400 text-sm">${stars}</div>
+                        </div>
+                        <p class="text-slate-600 text-sm">"${msg}"</p>
+                    </div>
+                `;
+                document.getElementById("reviewsList").insertAdjacentHTML("afterbegin", newReview);
+                this.reset();
+            });
+        }
+
+        // ==========================================
+        // 5. SMART BATCH TIP & DUAL WHATSAPP ROUTING
+        // ==========================================
+        function suggestBatch() {
+            const cls = document.getElementById("studentClass").value;
+            const tip = document.getElementById("smartTip");
+            const submitBtnText = document.getElementById("submitBtnText");
+
+            const tipsMap = {
+                "Nursery - Class 5th": "<strong>Mentor: Primary Wing Ma'am</strong> • All Subjects, Reading, Handwriting & Homework Care.",
+                "Class 6-8": "<strong>Mentor: Raman Sir</strong> • Junior Foundation Batch (Evening 6:30 PM – 8:00 PM) for Maths, Science & English.",
+                "Class 9": "<strong>Mentor: Raman Sir</strong> • Pre-Board Foundation Batch with NCERT Mastery & Weekly Tests.",
+                "Class 10": "<strong>Mentor: Raman Sir</strong> • Board Excellence Batch (4:00 PM – 5:15 PM) + Weekly Sunday Test Series.",
+                "Class 11": "<strong>Mentor: Raman Sir</strong> • Senior Secondary Concept Batch (Physics & Mathematics).",
+                "Class 12": "<strong>Mentor: Raman Sir</strong> • Class 12th Board Target Batch + PYQ & Sample Paper Practice."
+            };
+
+            if (cls === "Nursery - Class 5th") {
+                tip.className = "bg-teal-50 text-teal-800 text-sm p-3 rounded-lg flex items-center gap-2";
+                submitBtnText.textContent = "Send Primary Inquiry to Ma'am via WhatsApp";
+            } else {
+                tip.className = "bg-indigo-50 text-indigo-800 text-sm p-3 rounded-lg flex items-center gap-2";
+                submitBtnText.textContent = "Send Inquiry to Raman Sir via WhatsApp";
+            }
+
+            tip.innerHTML = `<i class="fas fa-robot shrink-0"></i><span>${tipsMap[cls]}</span>`;
+        }
+
+        const inquiryFormEl = document.getElementById("inquiryForm");
+        if (inquiryFormEl) {
+            inquiryFormEl.addEventListener("submit", function(e) {
+                e.preventDefault();
+                const name = document.getElementById("studentName").value;
+                const studentClass = document.getElementById("studentClass").value;
+                const subjects = document.getElementById("subjects").value;
+                const phone = document.getElementById("phone").value;
+
+                const isPrimary = studentClass === "Nursery - Class 5th";
+                const targetNumber = isPrimary ? MOTHER_WHATSAPP_NUMBER : FATHER_WHATSAPP_NUMBER;
+                const recipientTitle = isPrimary ? "Primary Wing (Nursery–5th)" : "Raman Sir";
+
+                const message =
+                    `*New Admission Inquiry - Raman Coaching Center (${recipientTitle})*%0A%0A` +
+                    `*Student Name:* ${encodeURIComponent(name)}%0A` +
+                    `*Class:* ${encodeURIComponent(studentClass)}%0A` +
+                    `*Subjects:* ${encodeURIComponent(subjects)}%0A` +
+                    `*Parent Phone:* ${encodeURIComponent(phone)}`;
+
+                window.open("https://wa.me/" + targetNumber + "?text=" + message, "_blank");
+            });
+        }
+
+        // ==========================================
+        // 6. RCC(s) AI ASSISTANT CHATBOT
+        // ==========================================
+        function toggleChat() {
+            document.getElementById("chatBox").classList.toggle("hidden");
+        }
+
+        function sendMessage() {
+            const input = document.getElementById("chatInput");
+            const text = input.value.trim();
+            if (!text) return;
+
+            const chatMessages = document.getElementById("chatMessages");
+            chatMessages.innerHTML += `<div class="bg-indigo-600 text-white p-2.5 rounded-lg ml-6 text-right">${text}</div>`;
+            input.value = "";
+
+            const q = text.toLowerCase();
+            let reply = "For fee details or batch admission, please fill out the WhatsApp inquiry form below to connect directly with us!";
+            if (q.includes("nursery") || q.includes("1st") || q.includes("5th") || q.includes("primary")) {
+                reply = "Our Primary Wing (Nursery to Class 5th) is personally taught by Ma'am! Select 'Nursery – Class 5th' in the inquiry form to message her directly on WhatsApp.";
+            } else if (q.includes("playlist") || q.includes("video") || q.includes("youtube")) {
+                reply = "Scroll to the 'Playlists & Links' section to watch free Class 10th & 12th One-Shot videos by Raman Sir!";
+            } else if (q.includes("pyq") || q.includes("paper") || q.includes("pdf")) {
+                reply = "You can download free Class 10th and 12th Previous Year Question Papers in the PYQs section above.";
+            } else if (q.includes("demo") || q.includes("fee") || q.includes("timing")) {
+                reply = "We offer a free 3-day demo class for all batches (Nursery to 12th)! Fill out the WhatsApp form below to book your slot.";
+            }
+
+            setTimeout(() => {
+                chatMessages.innerHTML += `<div class="bg-indigo-100 text-indigo-900 p-2.5 rounded-lg mr-6">${reply}</div>`;
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }, 400);
+        }
+        // ==========================================
+        // 7. WORKING LOGIN / REGISTER & SUGGESTION SYSTEM
+        // ==========================================
+        const AUTH_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwghCXV858lVgB0cDu0aVJU69mwlGEV7mcaSE9mHiyqTLoR-dyV4KpG2qLJmomh7byK/exec';
+        let isRegisterMode = false;
+
+        window.openAuthModal = function() {
+            const modal = document.getElementById("auth-modal");
+            if (modal) {
+                modal.style.display = "flex";
+                const status = document.getElementById("auth-status");
+                if (status) status.innerText = "";
+            }
+        };
+
+        window.closeAuthModal = function() {
+            const modal = document.getElementById("auth-modal");
+            if (modal) modal.style.display = "none";
+        };
+
+        window.addEventListener("click", function(event) {
+            const authModal = document.getElementById("auth-modal");
+            if (event.target === authModal) {
+                closeAuthModal();
+            }
+        });
+
+        window.toggleAuthMode = function(event) {
+            if (event) event.preventDefault();
+            isRegisterMode = !isRegisterMode;
+
+            const title = document.getElementById("modal-title");
+            const nameInput = document.getElementById("auth-name");
+            const submitBtn = document.getElementById("auth-submit-btn");
+            const toggleText = document.getElementById("toggle-text");
+            const toggleLink = document.getElementById("toggle-link");
+            const status = document.getElementById("auth-status");
+
+            status.innerText = "";
+
+            if (isRegisterMode) {
+                title.innerText = "Student Registration";
+                nameInput.style.display = "block";
+                submitBtn.innerText = "Register";
+                toggleText.innerText = "Already have an account?";
+                toggleLink.innerText = "Login here";
+            } else {
+                title.innerText = "Student Login";
+                nameInput.style.display = "none";
+                submitBtn.innerText = "Login";
+                toggleText.innerText = "New user?";
+                toggleLink.innerText = "Register here";
+            }
+        };
+
+             window.submitAuth = async function() {
+            const name = document.getElementById("auth-name").value.trim();
+            const email = document.getElementById("auth-email").value.trim().toLowerCase();
+            const password = document.getElementById("auth-password").value.trim();
+            const status = document.getElementById("auth-status");
+            const submitBtn = document.getElementById("auth-submit-btn");
+
+            if (!email || !password || (isRegisterMode && !name)) {
+                status.style.color = "#dc2626";
+                status.innerText = "Please fill in all required fields.";
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.innerText = isRegisterMode ? "Registering..." : "Logging in...";
+            status.style.color = "#4f46e5";
+            status.innerText = "Connecting to server...";
+
+            const params = new URLSearchParams();
+            params.append("action", isRegisterMode ? "register" : "login");
+            params.append("name", name);
+            params.append("email", email);
+            params.append("password", password);
+
+            try {
+                const res = await fetch(AUTH_SCRIPT_URL, { method: "POST", body: params });
+                const result = await res.json();
+
+                if (result.status === "success") {
+                    const userObj = { name: result.name, email: result.email, password: password };
+                    localStorage.setItem("rcc_currentUser", JSON.stringify(userObj));
+                    status.style.color = "#16a34a";
+                    status.innerText = "Success! Welcome, " + result.name;
+                    setTimeout(() => {
+                        closeAuthModal();
+                        updateAuthUI();
+                    }, 600);
+                } else {
+                    status.style.color = "#dc2626";
+                    status.innerText = result.message || "Authentication failed.";
+                }
+            } catch (err) {
+                status.style.color = "#dc2626";
+                status.innerText = "Error: " + err.message;
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerText = isRegisterMode ? "Register" : "Login";
+            }
+        };
+
+        window.logoutUser = function() {
+            localStorage.removeItem("rcc_currentUser");
+            updateAuthUI();
+        };
+
+        window.loadStudentFees = async function() {
+            const currentUser = JSON.parse(localStorage.getItem("rcc_currentUser"));
+            const loggedOutBox = document.getElementById("fees-logged-out");
+            const feesCard = document.getElementById("fees-card");
+            const feesStatus = document.getElementById("fees-status");
+            const refreshBtn = document.getElementById("refresh-fees-btn");
+
+            if (!currentUser) {
+                if (loggedOutBox) loggedOutBox.classList.remove("hidden");
+                if (feesCard) feesCard.classList.add("hidden");
+                if (feesStatus) feesStatus.classList.add("hidden");
+                if (refreshBtn) refreshBtn.classList.add("hidden");
+                return;
+            }
+
+            if (loggedOutBox) loggedOutBox.classList.add("hidden");
+            if (refreshBtn) refreshBtn.classList.remove("hidden");
+            if (feesStatus) {
+                feesStatus.classList.remove("hidden");
+                feesStatus.style.color = "#4f46e5";
+                feesStatus.innerText = "Loading monthly fee record...";
+            }
+
+            const params = new URLSearchParams();
+            params.append("action", "getFees");
+            params.append("email", currentUser.email);
+            params.append("password", currentUser.password || "");
+
+            try {
+                const res = await fetch(AUTH_SCRIPT_URL, { method: "POST", body: params });
+                const result = await res.json();
+
+                if (result.status === "success") {
+                    if (feesStatus) feesStatus.classList.add("hidden");
+                    if (feesCard) feesCard.classList.remove("hidden");
+                    document.getElementById("fee-batch").innerText = result.studentClass || "-";
+                    document.getElementById("fee-monthly").innerText = result.monthlyFee || 0;
+                    document.getElementById("fee-paid").innerText = result.totalPaid || 0;
+
+                    const grid = document.getElementById("monthly-fees-grid");
+                    grid.innerHTML = (result.months || []).map(m => {
+                        const val = m.status.toLowerCase();
+                        const isPaid = val === "paid" || val === "submitted" || val === "yes" || (!isNaN(val) && Number(val) > 0);
+                        return isPaid
+                            ? `<div class="bg-emerald-50 border border-emerald-200 rounded-xl p-2.5 text-center">
+                                 <span class="text-xs font-bold text-slate-800 block">${m.month}</span>
+                                 <span class="text-[11px] font-bold text-emerald-700 mt-0.5 block">✓ Submitted</span>
+                               </div>`
+                            : `<div class="bg-amber-50/70 border border-amber-200 rounded-xl p-2.5 text-center">
+                                 <span class="text-xs font-bold text-slate-800 block">${m.month}</span>
+                                 <span class="text-[11px] font-semibold text-amber-700 mt-0.5 block">${m.status}</span>
+                               </div>`;
+                    }).join("");
+                } else {
+                    if (feesCard) feesCard.classList.add("hidden");
+                    if (feesStatus) {
+                        feesStatus.classList.remove("hidden");
+                        feesStatus.style.color = "#d97706";
+                        feesStatus.innerText = result.message;
+                    }
+                }
+            } catch (err) {
+                if (feesStatus) {
+                    feesStatus.classList.remove("hidden");
+                    feesStatus.style.color = "#dc2626";
+                    feesStatus.innerText = "Error loading fees: " + err.message;
+                }
+            }
+        };
+
+        window.updateAuthUI = function() {
+            const currentUser = JSON.parse(localStorage.getItem("rcc_currentUser"));
+            const loginBtn = document.getElementById("login-btn");
+            const logoutBtn = document.getElementById("logout-btn");
+            const greeting = document.getElementById("user-greeting");
+            const fbNote = document.getElementById("fb-login-note");
+
+            if (currentUser) {
+                if (loginBtn) loginBtn.style.display = "none";
+                if (logoutBtn) logoutBtn.style.display = "inline-block";
+                if (greeting) greeting.innerText = "Welcome, " + currentUser.name + "!";
+                if (fbNote) {
+                    fbNote.style.color = "#16a34a";
+                    fbNote.innerText = "Logged in as " + currentUser.name + " (" + currentUser.email + ")";
+                }
+            } else {
+                if (loginBtn) loginBtn.style.display = "inline-block";
+                if (logoutBtn) logoutBtn.style.display = "none";
+                if (greeting) greeting.innerText = "";
+                if (fbNote) {
+                    fbNote.style.color = "#4f46e5";
+                    fbNote.innerText = "Please login first so we know who sent the suggestion.";
+                }
+            }
+
+            loadStudentFees();
+        };
+
+        window.submitFeedback = async function() {
+            const currentUser = JSON.parse(localStorage.getItem("rcc_currentUser"));
+            const msgInput = document.getElementById("feedback-msg");
+            const fbStatus = document.getElementById("fb-status");
+            const submitBtn = document.getElementById("fb-submit-btn");
+            const message = msgInput.value.trim();
+
+            if (!currentUser) {
+                fbStatus.style.color = "#dc2626";
+                fbStatus.innerText = "Please login first so we know who sent the suggestion!";
+                openAuthModal();
+                return;
+            }
+
+            if (!message) {
+                fbStatus.style.color = "#dc2626";
+                fbStatus.innerText = "Please write your suggestion first.";
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.innerText = "Sending...";
+
+            const params = new URLSearchParams();
+            params.append("action", "suggestion");
+            params.append("name", currentUser.name);
+            params.append("email", currentUser.email);
+            params.append("message", message);
+
+            try {
+                const res = await fetch(AUTH_SCRIPT_URL, { method: "POST", body: params });
+                const result = await res.json();
+
+                if (result.status === "success") {
+                    msgInput.value = "";
+                    fbStatus.style.color = "#16a34a";
+                    fbStatus.innerText = "Thank you, " + currentUser.name + "! Your suggestion has been saved.";
+                } else {
+                    fbStatus.style.color = "#dc2626";
+                    fbStatus.innerText = result.message || "Could not save suggestion.";
+                }
+            } catch (err) {
+                fbStatus.style.color = "#dc2626";
+                fbStatus.innerText = "Error: " + err.message;
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerText = "Send Suggestion →";
+            }
+        };
+
+        updateAuthUI();
+    </script>
+</body>
+</html>
+
+
+    
+        
