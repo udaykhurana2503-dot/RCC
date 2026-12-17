@@ -1240,10 +1240,14 @@ function filterPyq(cls) {
                 if (result.status === "success") {
                     if (feesStatus) feesStatus.classList.add("hidden");
                     if (feesCard) feesCard.classList.remove("hidden");
-                  document.getElementById("fee-batch").textContent = data.studentClass || "-";
-                 document.getElementById("fee-joining-date").textContent = data.joiningDate || "N/A";
-                 document.getElementById("fee-monthly").textContent = data.monthlyFee || "0";
-                 document.getElementById("fee-paid").textContent = data.totalPaid || "0";
+                    document.getElementById("fee-batch").innerText = result.studentClass || "-";
+                    document.getElementById("fee-monthly").innerText = result.monthlyFee || 0;
+                    const rawJoinDate = result.joiningDate;
+const cleanDate = rawJoinDate && !isNaN(Date.parse(rawJoinDate))
+  ? new Date(rawJoinDate).toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" })
+  : (rawJoinDate || "N/A");
+document.getElementById("fee-joining-date").innerText = cleanDate;
+                    document.getElementById("fee-paid").innerText = result.totalPaid || 0;
 
                     const grid = document.getElementById("monthly-fees-grid");
                     grid.innerHTML = (result.months || []).map(m => {
